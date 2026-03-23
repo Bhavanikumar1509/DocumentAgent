@@ -1,0 +1,19 @@
+[project]
+name = "adobe-test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "agno>=2.5.10",
+    "fastapi>=0.135.1",
+    "google-genai>=1.68.0",
+    "lancedb>=0.30.1",
+    "loguru>=0.7.3",
+    "pandas>=3.0.1",
+    "pypdf>=6.9.1",
+    "python-docx>=1.2.0",
+    "python-multipart>=0.0.22",
+    "tiktoken>=0.12.0",
+    "uvicorn>=0.42.0",
+]

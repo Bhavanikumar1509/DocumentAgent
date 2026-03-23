@@ -244,12 +244,33 @@ GET /ask?q=Your question here
 
 ---
 
+
+## Validation
+
+To validate the system:
+
+1. Prepare a set of sample questions and their expected answers based on the ingested documents.
+2. Use the `/ask` endpoint to query the system with the sample questions:
+
+   ```bash
+        curl "http://localhost:7017/ask?q=Your question here"
+   ```
+---
+
 ## Limitations
 
 * Overwrites database on each ingestion
 * No metadata filtering
 * Basic chunking strategy
 * Synchronous ingestion (blocking)
+
+---
+
+## Assumptions
+* The project is designed to work with .pdf and .docx files containing company documents.
+* A valid Google API key is required to generate embeddings using the Gemini model.
+*The system assumes that the uploaded documents contain structured text that can be chunked into meaningful sections.
+*The database is overwritten during each ingestion process.
 
 ---
 
